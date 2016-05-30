@@ -33,6 +33,6 @@ Example:
       value: 3
 
 ## Other values
-`Duration`: sets the length of a game in seconds
-`PlayerCap`: sets the maximum amount of players per game. Use -1 to allow unlimited. 
-`ScanContraband`: Enables Contraband Scanning.
+* `Duration`: sets the length of a game in seconds
+* `PlayerCap`: sets the maximum amount of players per game. Use -1 to allow unlimited. 
+* `ScanContraband`: Enables Contraband Scanning.
