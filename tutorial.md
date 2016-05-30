@@ -19,4 +19,4 @@ Players can now join the game using `/abba join [gameName]`.
 If any of the players in the game are currently carrying [contraband](config#contraband) then the game will not start and you will receive a message telling you which players are carrying contraband. 
 
 ### Cleanup
-If the option [RemoveFinished](config#RemoveFinished) is enabled, then you can skip this step, otherwise, remove it by executing `/abba remove <gameName>`. 
+now that the game is finished, you can remove it by executing `/abba remove <gameName>`. 
