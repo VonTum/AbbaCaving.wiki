@@ -18,5 +18,8 @@ Players can now join the game using `/abba join [gameName]`.
 `/abba start [gameName]`
 If any of the players in the game are currently carrying [contraband](config#contraband) then the game will not start and you will receive a message telling you which players are carrying contraband. 
 
+### Game End
+Once the game has ended, all players will be teleported back to spawn. Their scores will be tallied using the values defined in [ItemValues](config#ItemValues) and displayed on the scoreboard. 
+
 ### Cleanup
 now that the game is finished, you can remove it by executing `/abba remove <gameName>`. 
